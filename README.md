@@ -6,6 +6,7 @@
 
 ![Profile Views](https://komarev.com/ghpvc/?username=sp16373518210-tech&label=Profile%20Views&color=0B3D91&style=flat-square)
 [![GitHub followers](https://img.shields.io/github/followers/sp16373518210-tech?label=Followers&style=flat-square&color=071633)](https://github.com/sp16373518210-tech?tab=followers)
+[![Instagram](https://img.shields.io/badge/Instagram-mrshashankpandey-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/mrshashankpandey)
 
 </div>
 
